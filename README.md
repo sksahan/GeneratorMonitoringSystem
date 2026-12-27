@@ -9,7 +9,7 @@ condition and fuel level monitoring system using ESP32.
 
 [Editable SVG](hardware/schematics/GeneratorWiring.svg) · [Printable PDF](docs/GeneratorWiring.pdf)
 
-The 10 kΩ potentiometer simulates fuel level. Connect its outer pins to 3.3 V and ground and its centre wiper to GPIO35.
+The 100 kΩ potentiometer simulates fuel level. Connect its outer pins to 3.3 V and ground and its centre wiper to GPIO35.
 
 ## Project Objectives
 
@@ -28,7 +28,7 @@ The 10 kΩ potentiometer simulates fuel level. Connect its outer pins to 3.3 V a
 | Temperature Sensor | NTC 10K B3950 | GPIO34 |
 | Fixed Resistor | 9.73 kOhm | Voltage Divider |
 | Vibration Sensor | SW-420 | GPIO19 |
-| Fuel Level Simulator | 10K Potentiometer | GPIO35 |
+| Fuel Level Simulator | 100K Potentiometer | GPIO35 |
 | LCD Display | 1602 I2C | GPIO21, GPIO22 |
 
 ## Planned Features
