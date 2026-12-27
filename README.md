@@ -3,6 +3,14 @@
 An Industrial Internet of Things (IIoT) based generator
 condition and fuel level monitoring system using ESP32.
 
+## Circuit Diagram
+
+![ESP32 generator monitor with NTC, SW-420, 10 kΩ fuel simulator and 1602 LCD](hardware/diagrams/GeneratorWiring.png)
+
+[Editable SVG](hardware/schematics/GeneratorWiring.svg) · [Printable PDF](docs/GeneratorWiring.pdf)
+
+The 10 kΩ potentiometer simulates fuel level. Connect its outer pins to 3.3 V and ground and its centre wiper to GPIO35.
+
 ## Project Objectives
 
 - Monitor generator surface temperature.
